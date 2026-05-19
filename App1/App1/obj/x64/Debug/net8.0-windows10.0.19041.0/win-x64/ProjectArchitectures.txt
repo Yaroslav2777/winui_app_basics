@@ -1,0 +1,1 @@
+C:\Users\yaros\winui_app_basics\App1\App1\App1.csproj;x64
